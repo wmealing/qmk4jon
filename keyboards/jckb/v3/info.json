@@ -1,0 +1,42 @@
+{
+    "manufacturer": "Jon Co",
+    "keyboard_name": "jckb",
+    "maintainer": "jonco",
+    "bootloader": "rp2040",
+    "diode_direction": "ROW2COL",
+    "features": {
+        "bootmagic": true,
+        "rgb_matrix": true,
+        "command": false,
+        "console": false,
+        "extrakey": true,
+        "mousekey": true,
+        "dip_switch": true,
+        "nkro": true
+    },
+    "rgb_matrix": {
+        "driver": "ws2812"
+    },
+    "bootmagic": {
+        "matrix": [0, 0]
+    },
+    "ws2812": {
+        "pin": "GP1",
+        "driver": "vendor"
+    },
+    "dip_switch": {
+      "pins": ["GP0"]
+    },
+    "matrix_pins": {
+        "cols": ["GP10", "GP11", "GP12", "GP13", "GP14", "GP15", "GP16", "GP17", "GP18", "GP19", "GP20", "GP21", "GP22", "GP26", "GP27", "GP28"],
+        "rows": ["GP9", "GP8", "GP7", "GP6", "GP5", "GP4"]
+    },
+    "processor": "RP2040",
+    "url": "https://www.manilagear.com/",
+    "usb": {
+        "device_version": "1.0.0",
+        "pid": "0x010B",
+        "vid": "0xFEED"
+    }
+}
+

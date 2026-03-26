@@ -20,9 +20,9 @@
 #    error "RAW_ENABLE is not enabled"
 #endif
 
-// #include KEYMAP_C
+//#include KEYMAP_C
 
-#include "./keyboards/massdrop/ctrl/keymaps/openrgb/keymap.h" 
+#include "./keyboards/jckb/v2/keymaps/openrgb/keymap.h" 
 
 
 extern const uint16_t PROGMEM keymaps[][MATRIX_ROWS][MATRIX_COLS];
@@ -221,7 +221,8 @@ void openrgb_get_protocol_version(void) {
     raw_hid_buffer[1] = OPENRGB_PROTOCOL_VERSION;
 }
 void openrgb_get_qmk_version(void) {
-    raw_hid_buffer[0]    = OPENRGB_GET_QMK_VERSION;
+    raw_hid_buffer[0] = OPENRGB_GET_QMK_VERSION;
+    raw_hid_buffer[1] = RGB_MATRIX_LED_COUNT;
     uint8_t current_byte = 1;
     for (uint8_t i = 0; (current_byte < (RAW_EPSIZE - 2)) && (QMK_VERSION[i] != 0); i++) {
         raw_hid_buffer[current_byte] = QMK_VERSION[i];
